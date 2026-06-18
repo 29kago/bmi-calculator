@@ -1,0 +1,6 @@
+# Keep the repo limited to the live site only.
+# Private notes (*.docx) and source copies stay local.
+*
+!index.html
+!README.md
+!.gitignore
